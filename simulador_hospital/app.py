@@ -3,7 +3,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import pandas as pd
 import numpy as np
-import numpy as np
+
 #Parche para solucionar el problema de compatibilidad de numpy y umap########
 if not hasattr(np, "row_stack"):
     def _row_stack(tup, *args, **kwargs):
