@@ -17,3 +17,6 @@ lime
 umap-learn
 cloudpickle
 scikit-learn>=1.2.2
+numpy<2.4
+numba>=0.60
+umap-learn>=0.5.6
